@@ -1,0 +1,23 @@
+*{
+    transition: all.2s linear;
+    box-sizing: border-box; 
+    /* background-color: rgba(0, 255, 255, 0.429); */
+    /* margin: 0;
+    padding: 0; */
+
+}
+html{
+    scroll-behavior: smooth;
+    scroll-padding-top: 7em;
+    overflow-x: hidden;
+}
+body{
+    position: relative;
+}
+::-webkit-scrollbar{
+    width: 8px;
+    background-color: transparent;
+}
+::-webkit-scrollbar-thumb{
+        background-color: aquamarine;
+    }
